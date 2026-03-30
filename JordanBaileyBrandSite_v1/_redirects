@@ -1,0 +1,6 @@
+# Cloudflare Pages redirects
+# Redirect www to non-www (update yourdomain.com to your actual domain)
+# https://www.yourdomain.com/* https://yourdomain.com/:splat 301
+
+# 404 fallback
+/* /index.html 200
